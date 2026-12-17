@@ -1,0 +1,43 @@
+# Python bytecode and test/type/lint caches
+__pycache__/
+*.py[oc]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging and build output
+build/
+dist/
+wheels/
+*.egg-info
+pip-wheel-metadata/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local data and logs (keep directory structure via .gitkeep if needed)
+data/*
+!data/.gitkeep
+*.log
