@@ -8,7 +8,9 @@ import fitz  # PyMuPDF
 
 
 def read_pdf(pdf_path: str | Path) -> list[dict[str, Any]]:
+
     """Return PDF text page by page, preserving page numbers."""
+    
     path = Path(pdf_path)
     if not path.is_file():
         raise FileNotFoundError(f"PDF file not found: {path}")
